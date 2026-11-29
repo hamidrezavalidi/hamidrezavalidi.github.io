@@ -24,15 +24,30 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
   onload="renderMathInElement(document.getElementById('content'), {delimiters: [{left: '$', right: '$', display: false}], throwOnError: false});"></script>
 {% endif %}
+{% if site.google_site_verification and site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+{% if page.url == "/" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "{{ site.author.name }}",
+  "alternateName": ["Hamid Validi", "H. Validi"],
   "jobTitle": "{{ site.author.title }}",
-  "affiliation": {"@type": "CollegeOrUniversity", "name": "{{ site.author.university }}"},
-  "url": "{{ site.url }}",
+  "description": "Assistant Professor of Industrial, Manufacturing, and Systems Engineering at Texas Tech University working on integer programming, combinatorial optimization, and network optimization.",
+  "worksFor": {"@type": "CollegeOrUniversity", "name": "{{ site.author.university }}", "url": "{{ site.author.university_url }}"},
+  "affiliation": {"@type": "Organization", "name": "Department of {{ site.author.department }}", "url": "{{ site.author.department_url }}"},
+  "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Oklahoma State University"}, {"@type": "CollegeOrUniversity", "name": "Rice University"}],
+  "knowsAbout": ["Integer programming", "Combinatorial optimization", "Network optimization", "Political districting", "Graph partitioning"],
+  "email": "mailto:{{ site.author.email_user }}@{{ site.author.email_domain }}",
+  "url": "{{ site.url }}/",
   "image": "{{ site.author.photo | absolute_url }}",
-  "sameAs": ["{{ site.author.scholar }}", "{{ site.author.github }}", "{{ site.author.linkedin }}"]
+  "sameAs": [
+    "{{ site.author.scholar }}",
+    "{{ site.author.github }}",
+    "{{ site.author.linkedin }}",
+    "https://orcid.org/0000-0002-7983-7262",
+    "https://dblp.org/pid/233/9397"
+  ]
 }
 </script>
+{% endif %}

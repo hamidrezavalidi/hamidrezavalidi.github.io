@@ -9,6 +9,8 @@ description: >-
 url: "https://hamidrezavalidi.github.io"
 baseurl: ""
 lang: en
+# Paste the code from Google Search Console here (HTML tag method), e.g. "abc123...".
+google_site_verification: "R-qiYCWcm59LZeCO53f7AvTcLDFkzuqI2abK5RDOM8Y"
 
 author:
   name: Hamidreza Validi
