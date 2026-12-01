@@ -1,8 +1,14 @@
 # Refereed journal papers, newest first.
 # Authors: write "H. Validi" exactly for yourself (shown in bold).
 # Prefix a co-author with * to mark a mentee (e.g., "*S. Kroger").
-# tags must be keys from _data/topics.yml.
 # Optional fields: status, details, award, links.
+
+- title: "The longest induced path problem: Approximation hardness, primal heuristics, and MIP formulations"
+  authors: ["*S. Kroger", "H. Validi"]
+  venue: INFORMS Journal on Computing
+  venue_short: IJOC
+  status: Accepted
+  year: 2026
 
 - title: On diameter-bounded compact political districts with application to minority-majority redistricting
   authors: ["*S. Kroger", "H. Validi", "I. V. Hicks", "T. Perini"]

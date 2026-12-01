@@ -1,9 +1,6 @@
 # Submitted papers, other publications, and the dissertation.
 
 submitted:
-  - title: "The longest induced path problem: Approximation hardness, primal heuristics, and MIP formulations"
-    authors: ["*S. Kroger", "H. Validi"]
-    status: Major revision submitted to INFORMS Journal on Computing, September 2026
   - title: Optimizing staff assignment for an organ procurement organization
     authors: ["*G. Teodoro", "H. Validi", "H. Haro", "J. Moore", "J. Kirkendall", "S. Ibarra"]
     status: Major revision at INFORMS Journal on Applied Analytics, November 2026
