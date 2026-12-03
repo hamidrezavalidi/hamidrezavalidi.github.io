@@ -9,6 +9,9 @@
   venue_short: IJOC
   status: Accepted
   year: 2026
+  links:
+    - {label: arXiv, url: "https://arxiv.org/abs/2612.04002"}
+    - {label: code, url: "https://github.com/hamidrezavalidi/Longest_Induced_Path_Problem/tree/main"}
 
 - title: On diameter-bounded compact political districts with application to minority-majority redistricting
   authors: ["*S. Kroger", "H. Validi", "I. V. Hicks", "T. Perini"]
