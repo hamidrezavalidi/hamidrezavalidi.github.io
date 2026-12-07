@@ -1,6 +1,9 @@
 # Submitted papers, other publications, and the dissertation.
 
 submitted:
+  - title: Solving the minimum broadcast time problem
+    authors: ["T. Gumbo", "H. Validi", "I. V. Hicks"]
+    status: Major revision at INFORMS Journal on Computing, December 2026
   - title: Optimizing staff assignment for an organ procurement organization
     authors: ["*G. Teodoro", "H. Validi", "H. Haro", "J. Moore", "J. Kirkendall", "S. Ibarra"]
     status: Major revision at INFORMS Journal on Applied Analytics, November 2026
